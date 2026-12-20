@@ -1,0 +1,7 @@
+# Only send the Maven Wrapper, build descriptor and production sources to Docker.
+**
+!mvnw
+!.mvn/wrapper/maven-wrapper.properties
+!pom.xml
+!src/main/java/**/*.java
+!src/main/resources/application.properties

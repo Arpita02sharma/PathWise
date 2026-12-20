@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PathWise | Begin Your Origin Story</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Patrick+Hand&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        Path<span>Wise</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+
+        <a href="login.html" class="login-link">
+            Already have an account?
+        </a>
+    </nav>
+
+</header>
+
+
+<!-- REGISTRATION PAGE -->
+
+<main class="auth-page">
+
+    <div class="auth-decoration decoration-one">🕸︎</div>
+    <div class="auth-decoration decoration-two">🕷︎</div>
+    <div class="auth-decoration decoration-three">🕸︎</div>
+
+    <section class="register-card">
+
+        <div class="register-intro">
+
+            <div class="auth-badge">
+                🕸︎ YOUR ORIGIN STORY BEGINS
+            </div>
+
+            <h1>
+                Every hero has
+                <span>an origin story. 🕷︎</span>
+            </h1>
+
+            <p>
+                Your universe. Your story. Your beginning.
+                Create your profile and take the first step
+                towards your dream career.
+            </p>
+
+        </div>
+
+
+        <form id="registerForm" method="post">
+
+            <!-- NAME -->
+
+            <div class="form-group">
+
+                <label for="name">
+                    Your name
+                </label>
+
+                <input
+                        type="text"
+                        id="name"
+                        maxlength="100"
+                        name="name"
+                        placeholder="Every hero needs a name"
+                        required
+                >
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="form-group">
+
+                <label for="email">
+                    Email address
+                </label>
+
+                <input
+                        type="email"
+                        id="email"
+                        maxlength="254"
+                        autocomplete="username"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                >
+
+            </div>
+
+
+            <!-- PASSWORD -->
+
+            <div class="form-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                        type="password"
+                        id="password"
+                        autocomplete="new-password"
+                        minlength="8"
+                        placeholder="Protect your secret identity"
+                        required
+                >
+
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="form-group">
+
+                <label for="education">
+                    Education
+                </label>
+
+                <input
+                        type="text"
+                        id="education"
+                        maxlength="255"
+                        name="education"
+                        placeholder="e.g. B.Tech Computer Science"
+                >
+
+            </div>
+
+
+            <!-- SEMESTER + HOURS -->
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label for="semester">
+                        Semester
+                    </label>
+
+                    <input
+                            type="number"
+                            id="semester"
+                            name="semester"
+                            min="1"
+                            max="12"
+                            placeholder="5"
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="learningHours">
+                        Learning hours / week
+                    </label>
+
+                    <input
+                            type="number"
+                            id="learningHours"
+                            name="learningHours"
+                            min="1"
+                            max="168"
+                            placeholder="10"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- CAREER -->
+
+            <div class="form-group">
+
+                <label for="careerId">
+                    Choose your career mission 🕸︎
+                </label>
+
+                <select id="careerId" name="careerId" required>
+
+                    <option value="">Loading careers...</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- REGISTER BUTTON -->
+
+            <button
+                    type="submit"
+                    class="register-button">
+
+                Enter the Multiverse
+                <span>→</span>
+
+            </button>
+
+            <p id="registerMessage" class="form-message"></p>
+
+        </form>
+
+
+        <!-- SPIDER-MAN MEME -->
+
+        <div style="
+            margin-top: 18px;
+            padding: 14px;
+            text-align: center;
+            background: rgba(130, 45, 60, 0.08);
+            border: 1px dashed rgba(160, 75, 90, 0.35);
+            border-radius: 14px;
+            color: #b98b94;
+            font-size: 11px;
+            line-height: 1.8;
+        ">
+
+            <span style="font-size: 20px;">🕷︎</span>
+
+            <p>
+                No radioactive spider required.
+                <br>
+                Just create an account.
+            </p>
+
+            <p style="margin-top: 8px; font-style: italic;">
+                "It's a leap of faith."
+            </p>
+
+        </div>
+
+
+        <!-- LOGIN LINK -->
+
+        <div class="auth-footer">
+
+            Already part of the multiverse?
+
+            <a href="login.html">
+                Login here
+            </a>
+
+            🕸︎
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

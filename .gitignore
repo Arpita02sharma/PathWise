@@ -1,0 +1,46 @@
+**/target/
+*.class
+**/application.properties
+.env
+.env.*
+**/.idea/
+**/.vscode/
+.DS_Store
+Thumbs.db
+
+# Local backups
+/BACKEND/pathwise/backups/
+/FRONTEND/*_backup.*
+*.zip
+
+# Private SQL exports and backups. Keep schema, seed and test scripts eligible.
+*backup*.sql
+*dump*.sql
+*snapshot*.sql
+*private*.sql
+*export*.sql
+
+# Legacy screenshots
+/FRONTEND/Screenshot/
+
+# Private files and logs
+*.log
+*.pem
+*.key
+
+# Local development records
+/AGENTS.md
+/DEVELOPMENT_PROGRESS.md
+
+# Additional security exclusions
+*.bak
+*.dump
+*.jks
+*.p12
+*.pfx
+*.sql.gz
+**/application-prod.properties
+application-local.properties
+application-local.yml
+application-local.yaml
+!/BACKEND/pathwise/src/main/resources/application.properties

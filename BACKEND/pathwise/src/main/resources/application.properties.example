@@ -1,0 +1,11 @@
+# Inactive example for a separately configured application.
+# Run from BACKEND/pathwise once both configuration templates are activated.
+spring.application.name=PathWise
+server.address=127.0.0.1
+spring.config.import=file:./config/application.properties
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.jpa.hibernate.ddl-auto=none
+spring.sql.init.mode=never
+spring.jpa.show-sql=false
+logging.level.org.hibernate.orm.jdbc.bind=OFF
+pathwise.jwt.secret=${JWT_SECRET}

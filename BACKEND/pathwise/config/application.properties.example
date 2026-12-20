@@ -1,0 +1,4 @@
+# Provide all values through the private process environment.
+spring.datasource.url=${PATHWISE_DB_URL}
+spring.datasource.username=${PATHWISE_DB_USERNAME}
+spring.datasource.password=${PATHWISE_DB_PASSWORD}

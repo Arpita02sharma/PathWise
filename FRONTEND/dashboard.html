@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PathWise | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Patrick+Hand&display=swap"
+            rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="dashboard.html" class="logo">
+        Path<span>Wise</span>
+    </a>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html">Home</a>
+        <a href="login.html" class="dashboard-logout">Logout</a>
+    </nav>
+
+</header>
+
+<main class="dashboard">
+
+    <!-- WELCOME SECTION -->
+
+    <section class="dashboard-welcome">
+
+        <div>
+
+            <div class="dashboard-badge">
+                🕸 YOUR HERO JOURNEY
+            </div>
+
+            <h1>
+                Hey, <span id="userName">there</span> 🕷︎
+            </h1>
+
+            <p>
+                Every hero has a beginning.
+                This is where your story starts.
+            </p>
+
+        </div>
+
+        <div class="career-goal-card">
+
+            <span>
+                🕸 YOUR CAREER MISSION
+            </span>
+
+            <h2 id="careerGoal">
+                Loading career...
+            </h2>
+
+            <p>
+                It's a leap of faith.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ASSESSMENT ACTION -->
+
+    <section class="assessment-action readiness-panel" aria-labelledby="readinessTitle">
+        <div id="readinessRing">
+            <strong id="careerReadiness" aria-live="polite">—</strong>
+        </div>
+        <div class="readiness-copy">
+            <span class="mini-label">YOUR CAREER MISSION</span>
+            <h2 id="readinessTitle">Career readiness</h2>
+            <p id="readinessSummary">Checking your required skills...</p>
+            <p id="readinessCounts"></p>
+            <details>
+                <summary>How is readiness calculated?</summary>
+                <p>
+                    Each required skill earns points up to its target using your latest score.
+                    Unassessed skills earn zero. Divide the points earned by the total target
+                    points and multiply by 100. Roadmap completion tracks how many assessed
+                    career skills have reached their targets.
+                </p>
+            </details>
+        </div>
+
+        <a
+                href="assessment.html"
+                class="assessment-action-button">
+
+            Take Assessment →
+
+        </a>
+
+    </section>
+
+    <!-- DASHBOARD STATS -->
+
+    <section class="dashboard-stats">
+
+        <div class="stat-card stat-purple">
+
+            <span class="stat-icon">
+                🕸
+            </span>
+
+            <div>
+
+                <small>
+                    SKILLS ASSESSED
+                </small>
+
+                <strong id="skillsAssessed">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card stat-pink">
+
+            <span class="stat-icon">
+                🕷︎
+            </span>
+
+            <div>
+
+                <small>
+                    CAREER SKILL GAPS
+                </small>
+
+                <strong id="skillGaps">
+                    —
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card stat-yellow">
+
+            <span class="stat-icon">
+                →
+            </span>
+
+            <div>
+
+                <small>
+                    ROADMAP ITEMS
+                </small>
+
+                <strong id="roadmapItems">
+                    0
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="stat-card stat-blue">
+
+            <span class="stat-icon">
+                ✓
+            </span>
+
+            <div>
+
+                <small>
+                    ROADMAP COMPLETION
+                </small>
+
+                <strong id="progress">
+                    0%
+                </strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS + SKILL GAPS -->
+
+    <section class="dashboard-grid">
+
+        <!-- YOUR SKILLS -->
+
+        <div class="dashboard-card skills-card">
+
+            <div class="card-heading">
+
+                <div>
+
+                    <span class="mini-label">
+                        YOUR SKILLS
+                    </span>
+
+                    <h2>
+                        Your superpowers
+                    </h2>
+
+                </div>
+
+                <span class="card-decoration">
+                    🕸
+                </span>
+
+            </div>
+
+            <!-- DYNAMIC SKILLS -->
+
+            <div id="userSkillsList">
+
+                <p>
+                    Loading your skills...
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SKILL GAPS -->
+
+        <div class="dashboard-card gaps-card">
+
+            <div class="card-heading">
+
+                <div>
+
+                    <span class="mini-label">FREE LEARNING RESOURCES</span>
+                    <h2>What to learn next</h2>
+
+                </div>
+
+                <span class="card-decoration">
+                    🕷︎
+                </span>
+
+            </div>
+
+            <p id="priorityNote">Checking your skill gaps...</p>
+            <ol id="skillGapList"></ol>
+            <template id="learningItem">
+                <li class="learning-item">
+                    <div class="learning-heading">
+                        <strong></strong>
+                        <span class="gap-badge"></span>
+                    </div>
+                    <p class="learning-status"></p>
+                </li>
+            </template>
+
+            <a
+                    href="skill-analysis.html"
+                    class="small-action">
+
+                View full skill analysis →
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <section id="assessmentHistory" class="dashboard-card" aria-labelledby="historyTitle">
+        <div class="card-heading">
+            <div>
+                <span class="mini-label">YOUR ATTEMPTS</span>
+                <h2 id="historyTitle">Assessment history</h2>
+            </div>
+            <span class="card-decoration" aria-hidden="true">🕸</span>
+        </div>
+        <p class="history-help">
+            Select a skill to see every attempt, newest first. Times are local.
+            A score of 50% rising to 60% is a gain of 10 percentage points and a 20% relative improvement.
+        </p>
+        <div id="historyList">Loading your attempts...</div>
+        <button id="historyToggle" type="button" class="small-action" hidden
+                aria-controls="historyList" aria-expanded="false">View full assessment history</button>
+        <template id="skillHistory">
+            <details class="skill-history">
+                <summary>
+                    <span class="history-name"><strong></strong><small></small></span>
+                    <span>Latest score<strong class="latest-score"></strong></span>
+                    <span>Previous score<strong class="previous-score"></strong></span>
+                    <span>Percentage points<strong class="point-change"></strong></span>
+                    <span>Relative change<strong class="relative-change"></strong></span>
+                </summary>
+                <p class="history-reason" hidden></p>
+                <ol class="history-attempts" reversed></ol>
+            </details>
+        </template>
+    </section>
+
+    <!-- ROADMAP -->
+
+    <section class="roadmap-card dashboard-card">
+
+        <div class="roadmap-header">
+
+            <div>
+
+                <span class="mini-label">
+                    YOUR ROADMAP
+                </span>
+
+                <h2>
+                    Your next mission
+                    <span>🕷︎</span>
+                </h2>
+
+            </div>
+
+            <a
+                    href="roadmap.html"
+                    class="small-action">
+
+                View roadmap →
+
+            </a>
+
+        </div>
+
+        <div id="roadmapList">
+
+            <div class="roadmap-item">
+
+                <div class="roadmap-number">
+                    01
+                </div>
+
+                <div class="roadmap-content">
+
+                    <h3>
+                        Loading roadmap...
+                    </h3>
+
+                    <p>
+                        Building your personalized learning path.
+                    </p>
+
+                </div>
+
+                <span class="roadmap-status not-started">
+                    Loading
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="dashboard-quote">
+        <span aria-hidden="true">🕸</span>
+        <p>With great power comes great responsibility.</p>
+        <span aria-hidden="true">🕷︎</span>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

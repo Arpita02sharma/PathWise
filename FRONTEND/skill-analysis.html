@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PathWise | Discover Your Weaknesses</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&family=Patrick+Hand&display=swap"
+            rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+    <a href="dashboard.html" class="logo">
+        Path<span>Wise</span>
+    </a>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="projects.html">Projects</a>
+        <a href="login.html" class="dashboard-logout">Logout</a>
+    </nav>
+
+</header>
+
+
+<main class="skill-analysis-page">
+
+    <!-- INTRO -->
+
+    <section class="skill-analysis-intro">
+
+        <div class="skill-analysis-badge">
+            🕸︎ SPIDER-SENSE ACTIVATED
+        </div>
+
+        <h1>
+            Even heroes have
+            <span>weaknesses. 🕷︎</span>
+        </h1>
+
+        <p>
+            Knowing your weaknesses is your next superpower.
+            PathWise compares your current skills with
+            the skills required for your career mission.
+            Gaps are shown in percentage points (pp).
+        </p>
+
+        <p style="
+            margin-top: 15px;
+            color: #b98b94;
+            font-size: 13px;
+            font-style: italic;
+        ">
+            Your weaknesses don't define you.
+            What you do next does.
+        </p>
+
+    </section>
+
+
+    <!-- SUMMARY CARDS -->
+
+    <section class="analysis-summary">
+
+        <div class="analysis-summary-card summary-purple">
+
+            <span class="summary-icon">✦</span>
+
+            <div>
+                <small>CAREER GOAL</small>
+
+                <strong id="analysisCareer">
+                    Loading...
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="analysis-summary-card summary-pink">
+
+            <span class="summary-icon">♡</span>
+
+            <div>
+                <small>SKILLS WITH GAPS</small>
+
+                <strong id="analysisGapCount">
+                    0
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="analysis-summary-card summary-yellow">
+
+            <span class="summary-icon">→</span>
+
+            <div>
+                <small>BIGGEST GAP</small>
+
+                <strong id="biggestGap">
+                    0 pp
+                </strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILL ANALYSIS -->
+
+    <section class="skill-analysis-card">
+
+        <div class="skill-analysis-heading">
+
+            <div>
+
+                <span class="mini-label">
+                    🕸︎ MISSION: SKILL BREAKDOWN
+                </span>
+
+                <h2>
+                    Know your weaknesses
+                </h2>
+
+            </div>
+
+            <span class="analysis-decoration">
+                🕷︎
+            </span>
+
+        </div>
+
+
+        <div id="analysisList">
+
+            <div class="analysis-loading">
+
+                <span>🕸︎</span>
+
+                <p>
+                    Analyzing your skills...
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SPIDER-MAN MEME -->
+
+    <section style="
+        margin-top: 22px;
+        padding: 22px;
+        text-align: center;
+        background: rgba(130, 45, 60, 0.08);
+        border: 1px dashed rgba(160, 75, 90, 0.35);
+        border-radius: 18px;
+        color: #b98b94;
+    ">
+
+        <div style="
+            font-size: 28px;
+            margin-bottom: 8px;
+        ">
+            🕷︎
+        </div>
+
+        <p style="
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        ">
+            POV: ME AFTER CHECKING MY SKILL GAPS
+        </p>
+
+        <p style="font-size: 14px;">
+            Me: I'm ready for placements.
+            <br>
+            PathWise: Are you sure about that?
+            <br>
+            My spider-sense: We're in danger.
+        </p>
+
+        <p style="
+            margin-top: 14px;
+            font-size: 12px;
+            font-style: italic;
+            opacity: 0.85;
+        ">
+            With great skill gaps comes great responsibility.
+        </p>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

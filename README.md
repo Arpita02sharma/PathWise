@@ -123,11 +123,3 @@ Supply `PATHWISE_DB_URL`, `PATHWISE_DB_USERNAME` and `PATHWISE_DB_PASSWORD` priv
 - [Verification results and measurement limits](docs/BACKEND.md#what-changed-in-database-access)
 
 On the recorded synthetic fixture, seven GET requests used **18 SQL statements after optimization, down from 37**. This measures database statement counts. No latency or large-scale benchmark was performed.
-
-## Original author and license
-
-PathWise builds on [PathIQ](https://github.com/YUSHRA72/PathIQ), originally developed by [Yushra Ubaid (YUSHRA72)](https://github.com/YUSHRA72).
-
-The PathWise enhancements include authenticated access, assessment history and review, readiness calculations, learning links and targeted tests.
-
-The reviewed local upstream revision contains no project-level license. Redistribution permission remains unconfirmed. Verify the applicable terms or obtain permission from the rights holder before publication. No new license is assigned here. See [GitHub's repository licensing guidance](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
